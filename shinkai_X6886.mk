@@ -3,10 +3,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/infinix/X6886/device.mk)
 WITH_GMS := true
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/custom/config/common_full_phone.mk)
 
 PRODUCT_DEVICE := X6886
-PRODUCT_NAME := lineage_X6886
+PRODUCT_NAME := shinkai_X6886
 PRODUCT_BRAND := Infinix
 PRODUCT_MODEL := X6886
 PRODUCT_MANUFACTURER := INFINIX
@@ -24,3 +24,5 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=Infinix/X6886-OP/Infinix-X6886:16/BP2A.250605.031.A3/301650012:user/release-keys \
     DeviceName=Infinix-X6886 \
     DeviceProduct=X6886-OP
+
+SHINKAI_MAINTAINER := masukkan_nama
