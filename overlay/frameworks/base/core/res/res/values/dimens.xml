@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <dimen name="status_bar_height_default">124px</dimen>
+    <dimen name="status_bar_height_portrait">124px</dimen>
+    <dimen name="status_bar_height_landscape">28dp</dimen>
+    <dimen name="rounded_corner_radius_top">102px</dimen>
+    <dimen name="rounded_corner_radius_bottom">102px</dimen>
+</resources>

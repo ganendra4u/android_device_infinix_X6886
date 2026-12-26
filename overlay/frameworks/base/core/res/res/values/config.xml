@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <!-- Biometrics: use AIDL v3 IFingerprint/default (Rust Goodix UDFPS), disable legacy HIDL/SFPS -->
+    <string-array name="config_biometric_sensors" translatable="false" />
+    <bool name="config_is_powerbutton_fps">false</bool>
+    <array name="config_sfps_sensor_props" />
+    <integer-array name="config_udfps_sensor_props" translatable="false">
+        <item>540</item>
+        <item>2186</item>
+        <item>85</item>
+    </integer-array>
+    <bool name="config_ignoreUdfpsVote">true</bool>
+    <bool name="config_screen_off_udfps_enabled">true</bool>
+    <bool name="config_screen_off_udfps_default_on">true</bool>
+
+    <!-- Display / AMOLED / Refresh Rate / Cutout (Infinix Hot 60 Pro+ 1080x2400 @ 420dpi) -->
+    <integer name="config_defaultPeakRefreshRate">120</integer>
+    <integer name="config_defaultRefreshRate">90</integer>
+    <bool name="config_enableBurnInProtection">true</bool>
+    <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
+    <bool name="config_dozeAfterScreenOffByDefault">true</bool>
+    <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
+    <bool name="config_powerDecoupleInteractiveModeFromDisplay">true</bool>
+    <bool name="config_supportDoubleTapWake">true</bool>
+    <bool name="config_sustainedPerformanceModeSupported">true</bool>
+    <bool name="config_automatic_brightness_available">true</bool>
+    <bool name="config_showNavigationBar">true</bool>
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M -18,0 L -18,45 L 18,45 L 18,0 Z @dp</string>
+
+    <!-- IMS / VoLTE / VoWiFi / ViLTE / Wi-Fi -->
+    <bool name="config_device_volte_available">true</bool>
+    <bool name="config_device_vt_available">true</bool>
+    <bool name="config_device_wfc_ims_available">true</bool>
+    <bool name="config_carrier_volte_available">true</bool>
+    <bool name="config_carrier_wfc_ims_available">true</bool>
+    <bool name="config_wifi_softap_sae_supported">true</bool>
+</resources>

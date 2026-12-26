@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="physical_fingerprint_sensor_center_screen_location_x">540px</dimen>
+    <dimen name="physical_fingerprint_sensor_center_screen_location_y">2186px</dimen>
+    <dimen name="status_bar_padding_top">20px</dimen>
+    <dimen name="rounded_corner_content_padding">48px</dimen>
+    <dimen name="keyguard_indication_margin_bottom">6dp</dimen>
+    <dimen name="max_shade_window_blur_radius">18dp</dimen>
+    <integer name="config_screenRecorderMaxFramerate">144</integer>
+</resources>

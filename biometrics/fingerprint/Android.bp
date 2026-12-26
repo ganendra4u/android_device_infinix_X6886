@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+
+cc_prebuilt_binary {
+    name: "android.hardware.biometrics.fingerprint-service.x6886",
+    stem: "android.hardware.biometrics.fingerprint-service",
+    relative_install_path: "hw",
+    srcs: ["prebuilt/android.hardware.biometrics.fingerprint-service"],
+    init_rc: ["fingerprint-default.rc"],
+    vintf_fragments: ["manifest_fingerprint_transsion.xml"],
+    vendor: true,
+    check_elf_files: false,
+}

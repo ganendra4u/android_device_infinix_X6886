@@ -1,0 +1,19 @@
+service vendor.fingerprint-default /vendor/bin/hw/android.hardware.biometrics.fingerprint-service default
+    class hal
+    user system
+    group system input uhid wakelock
+    capabilities BLOCK_SUSPEND WAKE_ALARM
+    interface aidl android.hardware.biometrics.fingerprint.IFingerprint/default
+    writepid /dev/cpuset/system-background/tasks
+
+on post-fs-data
+    mkdir /data/vendor/goodix 0777 system system
+    mkdir /data/vendor/goodix/gf_data 0777 system system
+    write /proc/fingerprint_status 1
+    write /proc/gesture_function fp1
+    chown system root /dev/goodix_fp
+    chmod 0666 /dev/goodix_fp
+    chmod 0666 /sys/class/input/event4/device/device/fts_gesture_mode
+
+on property:sys.boot_completed=1
+    start vendor.fingerprint-default
